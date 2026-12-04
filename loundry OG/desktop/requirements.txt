@@ -1,0 +1,8 @@
+customtkinter>=5.2.2
+reportlab>=4.0.0
+openpyxl>=3.1.0
+
+# Optional, only for WHATSAPP_MODE=web (WhatsApp Web auto-attach):
+#   pip install playwright && python -m playwright install chromium
+# Kept optional because it downloads a ~150 MB browser and is unofficial.
+# playwright>=1.40.0
